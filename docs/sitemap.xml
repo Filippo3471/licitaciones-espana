@@ -49,7 +49,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://filippo3471.github.io/licitaciones-espana/sector/vehiculos-transporte.html</loc>
+    <loc>https://filippo3471.github.io/licitaciones-espana/sector/equipos-medicos-farmacia-cosmetica.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -61,7 +61,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://filippo3471.github.io/licitaciones-espana/sector/equipos-medicos-farmacia-cosmetica.html</loc>
+    <loc>https://filippo3471.github.io/licitaciones-espana/sector/vehiculos-transporte.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -79,12 +79,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://filippo3471.github.io/licitaciones-espana/sector/servicios-de-hosteleria-y-restauracion.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://filippo3471.github.io/licitaciones-espana/sector/mobiliario-articulos-del-hogar-limpieza.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
@@ -97,13 +91,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://filippo3471.github.io/licitaciones-espana/sector/maquinas-de-oficina-informatica.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://filippo3471.github.io/licitaciones-espana/sector/servicios-financieros-y-de-seguros.html</loc>
+    <loc>https://filippo3471.github.io/licitaciones-espana/sector/servicios-de-hosteleria-y-restauracion.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -115,7 +103,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://filippo3471.github.io/licitaciones-espana/sector/servicios-de-educacion-y-formacion.html</loc>
+    <loc>https://filippo3471.github.io/licitaciones-espana/sector/servicios-financieros-y-de-seguros.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://filippo3471.github.io/licitaciones-espana/sector/maquinas-de-oficina-informatica.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -128,6 +122,12 @@
   </url>
   <url>
     <loc>https://filippo3471.github.io/licitaciones-espana/sector/maquinaria-y-aparatos-electricos.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://filippo3471.github.io/licitaciones-espana/sector/servicios-de-educacion-y-formacion.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -157,12 +157,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://filippo3471.github.io/licitaciones-espana/sector/prendas-de-vestir-calzado.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://filippo3471.github.io/licitaciones-espana/sector/alimentacion-bebidas-tabaco.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
@@ -170,6 +164,24 @@
   </url>
   <url>
     <loc>https://filippo3471.github.io/licitaciones-espana/sector/equipos-de-laboratorio-optica-precision.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://filippo3471.github.io/licitaciones-espana/sector/prendas-de-vestir-calzado.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://filippo3471.github.io/licitaciones-espana/sector/otros-servicios-comunitarios-sociales-y-personales.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://filippo3471.github.io/licitaciones-espana/sector/servicios-inmobiliarios.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
